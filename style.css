@@ -183,6 +183,16 @@ th, td {
     text-align: center;
 }
 
+.to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 14px;
+    background-color: var(--surface);
+    border: 1px solid var(--accent);
+    text-decoration: none;
+}
+
 /*Responsive*/
 @media (max-width: 600px) {
     h1 {
