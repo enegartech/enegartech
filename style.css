@@ -28,11 +28,6 @@ a {
     color: var(--accent);
 }
 
-.note {
-    font-size: 20px;
-    color: var(--text);
-}
-
 .highlight {
     background-color: #1e4735;
 }
@@ -42,13 +37,6 @@ a {
     background-color: #1e4735;
     padding: 10px;
     margin-bottom: 10px;
-}
-
-.box {
-    border: 2px solid var(--accent);
-    padding: 15px;
-    margin: 30px;
-    background-color: var(--text);
 }
 
 /*Layout*/
@@ -84,22 +72,6 @@ footer {
     text-align: center;
 }
 
-.narrow {
-    width: 300px;
-    border: 2px solid var(--accent);
-}
-
-.limited {
-    max-width: 300px;
-    border: 2px solid var(--accent);
-}
-
-.centered {
-    border: 2px solid var(--accent);
-    max-width:600px;
-    margin: 0 auto;
-}
-
 /*Components*/
 nav ul {
     display: flex;
@@ -123,27 +95,9 @@ nav a:hover, nav a:focus {
     color: var(--bg);
 }
 
-footer a {
-    color: var(--accent);
-}
-
 header img {
     display: block;
     margin: 0 auto;
-}
-
-.row {
-    display: flex;
-    gap: 20px;
-    justify-content: space-between;
-    height: 150px;
-    border: 3px solid var(--accent);
-    align-items: flex-end;
-}
-
-.item {
-    border: 2px solid var(--accent);
-    padding: 10px;
 }
 
 table {
@@ -155,18 +109,6 @@ th, td {
     border: 1px solid var(--accent);
     padding: 10px;
     text-align: left;
-}
-
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px;
-}
-
-.tile {
-    border: 2px solid var(--accent);
-    padding: 20px;
-    text-align: center;
 }
 
 .skills {
