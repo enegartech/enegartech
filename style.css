@@ -9,7 +9,7 @@
 
 /*Base*/
 body {
-    font-family: Arial, sans-serif;
+    font-family: "Electrolize", sans-serif;
     background-color: var(--bg);
     color: var(--text);
     line-height: 1.6;
@@ -19,9 +19,11 @@ body {
     background-position: center;
 }
 
+
 h1 {
-    color: var(--accent);
+    font-family: Arial , sans-serif;
     font-size: 50px;
+    color: var(--accent);
     text-align: center;
 }
 
@@ -177,5 +179,8 @@ th, td {
     }
     header img {
         width: 120px;
+    }
+    body {
+        background-image: url(images/top-background-phone.png);
     }
 }
