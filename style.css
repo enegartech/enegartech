@@ -88,7 +88,7 @@ main {
 footer {
     padding: 15px;
     text-align: center;
-    color: var(--text);
+    color: var(--surface);
     text-shadow: #1e4735;
 }
 
@@ -185,5 +185,8 @@ th, td {
         background-attachment: fixed;
         background-position: center;
         background-size: cover;
+    }
+    footer {
+        color: var(--text);
     }
 }
