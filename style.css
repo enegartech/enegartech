@@ -183,5 +183,7 @@ th, td {
     body {
         background-image: url(images/top-background-phone.png);
         background-attachment: fixed;
+        background-position: center;
+        background-size: cover;
     }
 }
