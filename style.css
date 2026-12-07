@@ -88,8 +88,8 @@ main {
 footer {
     padding: 15px;
     text-align: center;
-    color: var(--surface);
-    text-shadow: #f4f7f4;
+    color: var(--text);
+    text-shadow: #1e4735;
 }
 
 /*Components*/
